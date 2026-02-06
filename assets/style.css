@@ -30,3 +30,23 @@
     font-style: italic;
 }
 
+:root {
+  /* Fonts */
+  --font-cursor: "CursorGothic","CursorGothic Fallback",system-ui,Helvetica Neue,Helvetica,Arial,sans-serif;
+  --font-mono: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+
+  /* Colors */
+  --color-primary-text: #EDECEC;
+  --color-secondary-text: #989895;
+  --color-primary-bg: #14120B;
+  --color-secondary-bg: #1B1913;
+  --color-btn-bg: var(--color-primary-text);
+  --color-btn-hover-bg: #D7D6D5;
+  --color-link: #F54E00;
+  --color-link-hover: #BE4004;
+
+  /* Font sizes */
+  --font-size-base: 1rem;
+  --font-size-mg: 1.25rem;
+  --font-size-lg: 1.5rem;
+}
